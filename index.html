@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Evelyn 🌙</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        180deg,
+        #050816,
+        #101b38,
+        #202b50
+    );
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    overflow-x: hidden;
+    padding: 35px 15px;
+}
+
+/* ESTRELLAS */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: .2; }
+    to { opacity: 1; }
+}
+
+/* LUNA */
+
+.moon {
+    position: fixed;
+    top: 35px;
+    right: 35px;
+    width: 75px;
+    height: 75px;
+    background: #fff4cc;
+    border-radius: 50%;
+    box-shadow: 0 0 35px #fff4cc,
+                0 0 80px #b8c9ff;
+    z-index: 0;
+}
+
+/* CONTENEDOR */
+
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 460px;
+    width: 100%;
+    margin: 70px auto 20px;
+    padding: 30px 22px;
+    text-align: center;
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 40px #7185ff22;
+}
+
+h1 {
+    font-size: 30px;
+    color: #e2d9ff;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #ffd4ec;
+    margin: 25px 0 15px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #d7ddf5;
+    margin-bottom: 17px;
+}
+
+.highlight {
+    color: #ffb9dd;
+    font-weight: bold;
+}
+
+/* GALERÍA */
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.photo {
+    background: rgba(255,255,255,.08);
+    padding: 10px;
+    border-radius: 17px;
+    border: 1px solid #b9bfff55;
+}
+
+.photo img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.photo p {
+    margin: 10px 0 0;
+    color: #e5dfff;
+    font-size: 14px;
+}
+
+/* PREGUNTA */
+
+.question {
+    font-size: 23px;
+    color: #ffd4ec;
+    margin: 25px 0;
+}
+
+button {
+    padding: 13px 22px;
+    margin: 6px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+}
+
+.yes {
+    background: #ff8fc7;
+    color: #32152c;
+}
+
+.think {
+    background: #dce4ff;
+    color: #17213d;
+}
+
+#response {
+    margin-top: 20px;
+    color: #ffd1e9;
+    line-height: 1.7;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #9daed8;
+}
+
+.emoji {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.heart {
+    font-size: 55px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+@media (max-width: 400px) {
+    h1 { font-size: 25px; }
+    .container { padding: 25px 17px; }
+    .moon {
+        width: 55px;
+        height: 55px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="moon"></div>
+
+<div class="container" id="main">
+
+    <div class="emoji">🌙✨</div>
+
+    <h1>Hola, Evelyn...</h1>
+
+    <p>
+        Dicen que el cielo está lleno de estrellas,
+        pero entre tantas cosas bonitas,
+        hay alguien que destaca para mí.
+    </p>
+
+    <p>
+        Quería hacer algo especial para ti,
+        porque te amo tanto y quiero que lo sepas.
+        .
+    </p>
+
+    <p class="highlight">
+        Y hoy quiero compartir algo contigo...
+    </p>
+
+    <h2>Los ojos mas bellos que he visto.</h2>
+
+    <p>
+        lo bella que es esta mujer, reina, preciosa.
+        
+    </p>
+
+    <!-- AQUÍ ESTÁN TUS 3 FOTOS -->
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="fotos/foto1.jpg" alt="Recuerdo 1">
+            <p>𝓵𝓪 𝓶𝓾𝓳𝓮𝓻 𝓺𝓾𝓮 𝓪𝓶𝓸 💕</p>
+        </div>
+
+        <div class="photo">
+            <img src="fotos/foto2.jpg" alt="Recuerdo 2">
+            <p>𝓵𝓪 𝓶á𝓼 𝓫𝓮𝓵𝓵𝓪 💕</p>
+        </div>
+
+        <div class="photo">
+            <img src="fotos/foto3.jpg" alt="Recuerdo 3">
+            <p>𝓶𝓲 𝓹𝓻𝓲𝓷𝓬𝓮𝓼𝓪 💕</p>
+        </div>
+
+    </div>
+
+    <h2>Hay algo que quiero preguntarte...</h2>
+
+    <div class="question">
+        ¿Quieres ser mi novia?..
+    </div>
+
+    <button class="yes" onclick="accept()">
+        okeyacepto
+    </button>
+
+    <button class="think" onclick="think()">
+        nojeje, matate y bañate
+    </button>
+
+    <div id="response"></div>
+
+    <div class="footer">
+        Hecho para mis ojos de estrella ✨
+    </div>
+
+</div>
+
+<script>
+
+// CREAR ESTRELLAS
+
+const stars = document.getElementById("stars");
+
+for (let i = 0; i < 100; i++) {
+    const star = document.createElement("div");
+
+    star.className = "star";
+
+    star.style.left = Math.random() * 100 + "%";
+    star.style.top = Math.random() * 100 + "%";
+
+    const size = Math.random() * 3 + 1;
+
+    star.style.width = size + "px";
+    star.style.height = size + "px";
+
+    star.style.animationDelay =
+        Math.random() * 3 + "s";
+
+    stars.appendChild(star);
+}
+
+// SI RESPONDE QUE SÍ
+
+function accept() {
+
+    document.getElementById("main").innerHTML = `
+
+        <div class="heart">❤️</div>
+
+        <h1>jejegracias, amor mio, te amo 3 millones!</h1>
+
+        <p>
+            No sabes lo feliz que me hace
+            saber que quieres compartir
+            tu amor conmigo
+        </p>
+
+        <p>
+            Espero que podamos crear
+            un futuro juntos los dos
+        </p>
+
+        <h2>
+            Tú y yo, bajo las mismas estrellas. 🌙
+        </h2>
+
+        <div class="footer">
+            Espero poder hacerte feliz, amor mio... ✨
+        </div>
+
+    `;
+
+    window.scrollTo(0, 0);
+}
+
+// SI QUIERE PENSARLO
+
+function think() {
+
+    document.getElementById("response").innerHTML =
+        "No hay prisa, Evelyn, tómate tu tiempo, siempre te esperare 💗";
+
+}
+
+</script>
+
+</body>
+</html>
